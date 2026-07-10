@@ -2,5 +2,12 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./apps/estate-match-be-e2e"
+    },
+    {
+      "path": "./apps/estate-match-be"
+    }
+  ]
 }
